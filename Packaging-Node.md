@@ -1,0 +1,1 @@
+GPG required for [np](https://www.npmjs.com/package/np) to push git tags.
